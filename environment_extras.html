@@ -25,7 +25,7 @@
       AFRAME.registerComponent('fireflies', {
         schema: {
           count: { type: 'number', default: 40 },
-          radius: { type: 'number', default: 15 }
+          radius: { type: 'number', default: 30 }
         },
         init: function () {
           const data = this.data;
@@ -111,7 +111,7 @@
       <a-light type="directional" color="#6688cc" intensity="0.45" position="-5 10 -5"></a-light>
 
       <!-- 3. FIREFLIES SYSTEM -->
-      <a-entity fireflies="count: 50; radius: 30"></a-entity>
+      <a-entity fireflies="count: 50; radius: 14"></a-entity>
 
       <!-- 4. CENTRAL CAMPFIRE LANDMARK -->
       <a-entity position="0 0 -5">
